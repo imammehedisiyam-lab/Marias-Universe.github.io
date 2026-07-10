@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maria's Universe — A Gift Made of Stars</title>
+<meta name="description" content="A cinematic digital gift for Maria, made with love.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500;1,600&family=Quicksand:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Ambient canvas layers -->
+<canvas id="galaxy-canvas"></canvas>
+<canvas id="fx-canvas"></canvas>
+
+<!-- Cinematic preloader / welcome -->
+<section id="welcome-screen">
+  <div class="welcome-inner">
+    <p class="eyebrow">a small universe, just for you</p>
+    <h1 class="glow-title">
+      <span class="line">Welcome to</span>
+      <span class="line line-name">Maria&rsquo;s Universe</span>
+    </h1>
+    <button id="enter-btn" class="btn-ghost">
+      <span>Step Inside</span>
+    </button>
+  </div>
+</section>
+
+<!-- Music control (fixed, appears after entry) -->
+<button id="music-toggle" class="music-btn" aria-label="Play background music">
+  <span class="music-icon" aria-hidden="true">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </span>
+  <span class="music-label">music</span>
+</button>
+<audio id="bg-audio" src="assets/audio/music.mp3" preload="none" loop></audio>
+
+<main id="site" hidden>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="eyebrow">for the one who lights up every room</p>
+      <h2 class="display-xl">Somewhere among a hundred billion stars,<br>one of them is <em>you</em>.</h2>
+      <p class="hero-sub">Scroll gently. There's a gift waiting below.</p>
+      <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- GIFT BOX -->
+  <section class="gift-section" id="gift">
+    <p class="eyebrow">a little something</p>
+    <h2 class="display-lg">Open your gift, Maria</h2>
+    <p class="section-sub">Click the box. Make a wish first.</p>
+
+    <div class="gift-wrap">
+      <button id="gift-box" class="gift-box" aria-label="Open your gift">
+        <div class="box-lid"></div>
+        <div class="box-base"></div>
+        <div class="ribbon-v"></div>
+        <div class="ribbon-h"></div>
+        <div class="bow"></div>
+        <div class="box-glow"></div>
+      </button>
+      <p class="gift-hint" id="gift-hint">tap to open</p>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="letter-section" id="letter">
+    <div class="glass-card letter-card">
+      <p class="eyebrow">a letter, just for you</p>
+      <h2 class="display-md">Dear Maria,</h2>
+      <div id="typed-letter" class="typed-letter" aria-live="polite"></div>
+      <button id="skip-typing" class="btn-text">skip animation</button>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <p class="eyebrow">constellations of us</p>
+    <h2 class="display-lg">A Few Memories</h2>
+    <p class="section-sub">Replace these with real photos any time — see the README.</p>
+
+    <div class="gallery-grid">
+      <figure class="gallery-item"><img src="assets/images/memory1.svg" alt="Memory placeholder one" loading="lazy"><figcaption>that one afternoon</figcaption></figure>
+      <figure class="gallery-item"><img src="assets/images/memory2.svg" alt="Memory placeholder two" loading="lazy"><figcaption>the trip we still talk about</figcaption></figure>
+      <figure class="gallery-item"><img src="assets/images/memory3.svg" alt="Memory placeholder three" loading="lazy"><figcaption>too much laughing</figcaption></figure>
+      <figure class="gallery-item"><img src="assets/images/memory4.svg" alt="Memory placeholder four" loading="lazy"><figcaption>your favorite song, on repeat</figcaption></figure>
+      <figure class="gallery-item"><img src="assets/images/memory5.svg" alt="Memory placeholder five" loading="lazy"><figcaption>a very late night call</figcaption></figure>
+      <figure class="gallery-item"><img src="assets/images/memory6.svg" alt="Memory placeholder six" loading="lazy"><figcaption>right here, right now</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- FINALE -->
+  <section class="finale-section" id="finale">
+    <div class="finale-inner">
+      <p class="eyebrow">before you go</p>
+      <h2 class="display-xl finale-title">Thank you for being<br><span>My Precious Friend.</span></h2>
+      <p class="signature">Made with <span class="heart-mark">&#10084;</span> by Siyam.</p>
+    </div>
+  </section>
+
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
